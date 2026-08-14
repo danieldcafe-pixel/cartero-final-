@@ -1,7 +1,7 @@
 const CONFIG = {
   recipient: "Linda",
   sender: "Shona",
-  defaultMessage: "we have been taken captive in our home¡ Call 911 immediately",
+  defaultMessage: "we have been taken captive in our home! Call 911 immediately",
   postmanStartPosition: -10,   // % left, entra desde fuera de pantalla
   postmanStuckPosition: 40,    // % left donde se queda atascado a mitad de camino
   postmanFallPosition: 82,     // % left donde cae, cerca del final pero dentro del cuadro
